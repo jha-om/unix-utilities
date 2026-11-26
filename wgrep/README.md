@@ -1,5 +1,10 @@
 <!--WGREP == grep command implementation-->
 
+- grep returns 
+	- 0 => if at least one line matches
+	- 1 => if none matches
+	- 2 => on error
+
 ### COMMANDS USED:
 - fopen(pathname, mode) => opening the file
 	- pathname => file wanting to open path
